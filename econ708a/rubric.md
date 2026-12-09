@@ -55,12 +55,12 @@ stated and honestly assessed?
 
 - **5**: The question is clear and the setting is specific (who or what
   is treated, when, compared with whom). The method fits the setting,
-  and the student says why this method over the alternatives from the
-  course. The identifying assumptions (parallel trends, no anticipation,
-  exclusion, no manipulation at the cutoff, and so on) are stated in
-  this setting’s own terms and honestly assessed, including the ways
-  they might fail. A DAG or equation shows the causal parameter of
-  interest.
+  and the student says why it fits and what would make it a poor fit.
+  Comparisons with methods from later modules are not expected. The
+  identifying assumptions (parallel trends, no anticipation, exclusion,
+  no manipulation at the cutoff, and so on) are stated in this setting’s
+  own terms and honestly assessed, including the ways they might fail. A
+  DAG or equation shows the causal parameter of interest.
 - **3**: The method fits, but the assumptions are stated generically
   (copied from the notes) or the threats are thin. The causal parameter
   is present but vaguely defined.
