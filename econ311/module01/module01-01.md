@@ -71,11 +71,12 @@ how the recording works.
 This course requires three pieces of software: R, RStudio, and Claude
 Code. This module will walk you through installing all three. Claude
 Code is not optional — it is a required tool for this course, and you
-will use it throughout. A separate AI policy document (linked from the
-syllabus) explains exactly how you are expected to use it; the short
-version is that it should make you a better analyst, not replace your
-own understanding, since the recorded presentations will find that gap
-quickly if it exists.
+will use it throughout. The [Artificial
+Intelligence](https://alexcardazzi.github.io/econ311/syllabus.html#artificial-intelligence)
+section of the syllabus explains exactly how you are expected to use it;
+the short version is that it should make you a better analyst, not
+replace your own understanding, since the recorded presentations will
+find that gap quickly if it exists.
 
 ## A Note on Learning R vs using Claude
 

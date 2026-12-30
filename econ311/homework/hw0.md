@@ -29,7 +29,10 @@ assignment — learning to work with it is part of the point, and Question
 need at your fingertips *all semester*. If Claude does all of it and you
 retain none of it, you’re only cheating yourself.
 
-Submit the rendered `.html` file on Canvas.
+Upload the rendered `.html` file to your ePortfolio, and then submit the
+link to your ePortfolio on Canvas. See the
+[ePortfolio](https://alexcardazzi.github.io/econ311/syllabus.html#eportfolio)
+section of the syllabus for help setting one up.
 
 ## Question 1
 

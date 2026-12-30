@@ -422,17 +422,37 @@ have produced the same thing. If the answer is yes, then the student has
 not added any value, and their AI use was substitutive. Students may
 also frame this question through the lens of employment and ask
 themselves whether someone would hire them for what they produced, or if
-this is instead something an AI could produce (for much a lower cost)?
+this is instead something an AI could produce (for a much lower cost)?
 Companies are chomping at the bit to cut labor costs by replacing
 employees with AI; do something that makes this a difficult decision for
 them.
+
+In practice, this means that you need to understand the AI’s output.
+Memorizing syntax is no longer as important as it once was, since the AI
+can handle much of that for you. What still matters is the organization
+of an analysis and the process behind it: knowing what to do, in what
+order, and why. The best way to keep track of what is going on is to
+have the AI help you *step by step*, rather than having it do the whole
+thing in one go. For example, start by telling Claude to read the data
+and give you a summary. Then, **you** decide what to produce next, and
+have Claude help you produce it. Evaluate and critique the output after
+each step, before moving on to the next one.
+
+A course like this one is a good place to work through some of this
+yourself. In school, you worked through multiplication tables by hand,
+only to use a calculator later on. The calculator is useful *because*
+you understand what it is doing and can tell when an answer looks wrong.
+This is the same idea. For now, Claude should be your collaborator.
+Later on, once you know what good work looks like, it can be your
+assistant.
 
 Rather than policing AI use, the course is designed so that the work
 itself shows whether you understand it. There are two mechanisms for
 this:
 
-- **Process Reflection**. Claude Code does not produce shareable
-  conversation transcripts. Instead, every report must include a Process
+- **Process Reflection**. I am not asking for transcripts of your
+  conversations with Claude, because I would rather hear about your
+  process in your own words. Every report must include a Process
   Reflection section, written by you, that answers: What did you try
   first? What did Claude suggest? What did you change, and why? Where
   did you push back on the AI’s suggestion? (Claude Code is not allowed
@@ -456,11 +476,13 @@ grade on the underlying assignment to be revised accordingly.
 
 #### Directions for using AI
 
-Claude Code requires a paid subscription or per-token billing. Plans are
-currently available at \$20/month, \$100/month, or \$200/month, and
-per-token billing is also an option. The \$20/month plan is a reasonable
-starting point (and what I personally subscribe to); if you find that
-you need more capacity, you can upgrade at your own discretion.
+Claude Code is not included in Claude’s free plan; it requires a paid
+subscription or per-token billing. Plans and prices change, so please
+see [Anthropic’s pricing page](https://claude.com/pricing) for current
+options. The lowest-cost paid plan that includes Claude Code is a
+reasonable starting point (and what I personally subscribe to); if you
+find that you need more capacity, you can upgrade at your own
+discretion.
 
 Students will use Claude Code with a starter
 [`CLAUDE.md`](https://alexcardazzi.github.io/econ708a/CLAUDE.md) file
@@ -481,6 +503,19 @@ For example, consider the following good and bad uses of AI:
 > I am planning a difference-in-differences study of a state policy. Can
 > you help me figure out whether county-level data on my outcome exists
 > for the years I need, and how hard it is to download?
+>
+> *or*
+>
+> Please read in this dataset and give me a summary of the variables.
+> Don’t do any analysis yet. I will look over the summary and then tell
+> you what I want to make first.
+>
+> *or*
+>
+> I have been able to clean the data and estimate my model, but I’m not
+> sure how to interpret the coefficient on my interaction term. Can you
+> talk through it with me, and then I will write up the interpretation
+> myself?
 >
 > *or*
 >

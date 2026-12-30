@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -2379,9 +2379,21 @@ vertical-align: -.125em;
    
   <ul>
   <li><a href="#what-is-claude-code" id="toc-what-is-claude-code" class="nav-link active" data-scroll-target="#what-is-claude-code">What Is Claude Code?</a></li>
-  <li><a href="#ways-to-run-claude-code" id="toc-ways-to-run-claude-code" class="nav-link" data-scroll-target="#ways-to-run-claude-code">Ways to Run Claude Code</a></li>
-  <li><a href="#installing-claude-code" id="toc-installing-claude-code" class="nav-link" data-scroll-target="#installing-claude-code">Installing Claude Code</a></li>
-  <li><a href="#checking-it-worked" id="toc-checking-it-worked" class="nav-link" data-scroll-target="#checking-it-worked">Checking It Worked</a></li>
+  <li><a href="#where-to-run-claude-code" id="toc-where-to-run-claude-code" class="nav-link" data-scroll-target="#where-to-run-claude-code">Where to Run Claude Code</a></li>
+  <li><a href="#before-you-install" id="toc-before-you-install" class="nav-link" data-scroll-target="#before-you-install">Before You Install</a></li>
+  <li><a href="#setting-up-claude-code" id="toc-setting-up-claude-code" class="nav-link" data-scroll-target="#setting-up-claude-code">Setting Up Claude Code</a>
+  <ul class="collapse">
+  <li><a href="#step-1-open-the-terminal-in-rstudio" id="toc-step-1-open-the-terminal-in-rstudio" class="nav-link" data-scroll-target="#step-1-open-the-terminal-in-rstudio">Step 1: Open the Terminal in RStudio</a></li>
+  <li><a href="#step-2-install-claude-code" id="toc-step-2-install-claude-code" class="nav-link" data-scroll-target="#step-2-install-claude-code">Step 2: Install Claude Code</a></li>
+  <li><a href="#step-3-check-that-it-installed" id="toc-step-3-check-that-it-installed" class="nav-link" data-scroll-target="#step-3-check-that-it-installed">Step 3: Check That It Installed</a></li>
+  <li><a href="#step-4-go-to-your-course-folder" id="toc-step-4-go-to-your-course-folder" class="nav-link" data-scroll-target="#step-4-go-to-your-course-folder">Step 4: Go to Your Course Folder</a></li>
+  <li><a href="#step-5-launch-claude-code" id="toc-step-5-launch-claude-code" class="nav-link" data-scroll-target="#step-5-launch-claude-code">Step 5: Launch Claude Code</a></li>
+  </ul></li>
+  <li><a href="#working-with-claude-code" id="toc-working-with-claude-code" class="nav-link" data-scroll-target="#working-with-claude-code">Working with Claude Code</a>
+  <ul class="collapse">
+  <li><a href="#workflow" id="toc-workflow" class="nav-link" data-scroll-target="#workflow">Workflow</a></li>
+  </ul></li>
+  <li><a href="#if-something-goes-wrong" id="toc-if-something-goes-wrong" class="nav-link" data-scroll-target="#if-something-goes-wrong">If Something Goes Wrong</a></li>
   <li><a href="#your-course-claude.md" id="toc-your-course-claude.md" class="nav-link" data-scroll-target="#your-course-claude.md">Your Course CLAUDE.md</a></li>
   <li><a href="#saving-the-course-notes" id="toc-saving-the-course-notes" class="nav-link" data-scroll-target="#saving-the-course-notes">Saving the Course Notes</a></li>
   <li><a href="#session-logs" id="toc-session-logs" class="nav-link" data-scroll-target="#session-logs">Session Logs</a></li>
@@ -2428,41 +2440,218 @@ vertical-align: -.125em;
 <section id="what-is-claude-code" class="level2">
 <h2 class="anchored" data-anchor-id="what-is-claude-code">What Is Claude Code?</h2>
 <p>You’ve probably used a chat-window AI tool before — you type a question, it types back an answer. Claude Code is different: it works directly inside your files and folders. Instead of copy-pasting code between a chat window and RStudio, you point it at your project, and it can read your scripts, write new code, run code, and edit files directly.</p>
-<p>This matters for this course specifically: your process reflections (part of every homework) ask you to describe how you used Claude Code on that assignment. And to be clear, <strong>you are required to use Claude Code</strong> (or something like it), both in this course and beyond it. AI is now a standard part of the workplace, especially for new grads, so learning to use it well is essential for staying competitive. However, it’s far from perfect, which is why you, as the human, are 100% responsible for its output.</p>
+<p>This matters for this course specifically: your process reflections (part of every homework) ask you to describe how you used Claude Code on that assignment. And to be clear, <strong>you are required to use Claude Code</strong> in this course. AI is now a standard part of the workplace, especially for new grads, so learning to use it well is essential for staying competitive. However, it’s far from perfect, which is why you, as the human, are 100% responsible for its output.</p>
 </section>
-<section id="ways-to-run-claude-code" class="level2">
-<h2 class="anchored" data-anchor-id="ways-to-run-claude-code">Ways to Run Claude Code</h2>
-<p>Claude Code is normally used from a terminal — a text-based way of giving your computer instructions instead of clicking buttons — but you have a few options, and any of them is fine for this course:</p>
-<ul>
-<li><strong>RStudio’s Terminal tab</strong>: built into RStudio, next to the Console in the bottom-left panel. No extra setup required.</li>
-<li><strong>Your computer’s native terminal</strong>: Terminal on Mac, PowerShell or Windows Terminal on Windows, if you’re already comfortable with one.</li>
-<li><strong>A GUI (desktop app) version</strong>: Claude Code also has graphical desktop apps if you’d rather not use a command line at all. Check <a href="https://claude.com/claude-code">claude.com/claude-code</a> for current availability on your OS.</li>
-</ul>
-<p>Whichever you choose, the rest of this course will sometimes describe things in terms of typing commands — if you use the GUI version, the same ideas apply, just through buttons instead of typed commands.</p>
-</section>
-<section id="installing-claude-code" class="level2 page-columns page-full">
-<h2 class="anchored" data-anchor-id="installing-claude-code">Installing Claude Code</h2>
-<p>Claude Code is maintained by Anthropic (the company behind the Claude models). Install instructions are OS-specific and occasionally change, so rather than list exact commands here that might go stale, install it by following the current instructions at <a href="https://claude.com/claude-code">claude.com/claude-code</a>.</p>
+<section id="where-to-run-claude-code" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="where-to-run-claude-code">Where to Run Claude Code</h2>
+<p>Claude Code runs in a <strong>terminal</strong>, which is a text-based way of giving your computer instructions instead of clicking buttons. You type a command, press Enter, and read what comes back.</p>
+<p>In this course, we will use the <strong>Terminal tab in RStudio</strong>, which is next to the Console in the bottom-left panel. This keeps your code, plots, and Claude all in one window. Your computer also has its own terminal (Terminal on Mac, PowerShell on Windows). Claude Code works the same way there, so you can use that, too, if you’re already comfortable with it. However, these instructions use RStudio, and the Onboarding Homework asks for a screenshot of Claude Code running in RStudio’s Terminal tab.</p>
 
 <div class="no-row-height column-margin column-container"><div class="margin-aside">
-<p><span class="fragment">The terminal-based version runs on Node.js. If you don’t already have Node installed, the official instructions will walk you through getting it first — this is a one-time setup step.</span></p>
-</div></div><p>A few things to know before you start:</p>
+<p>The <strong>Console</strong> and the <strong>Terminal</strong> are neighbors, but they are not the same thing. The Console understands R code. The Terminal understands commands for your computer. If you type <code>claude</code> in the Console, R will tell you <code>object &#39;claude&#39; not found</code>.</p>
+</div></div></section>
+<section id="before-you-install" class="level2">
+<h2 class="anchored" data-anchor-id="before-you-install">Before You Install</h2>
 <ul>
 <li>You’ll need an <strong>Anthropic account</strong> to log in.</li>
-<li>Claude Code is <strong>not free</strong>. It requires either a paid subscription or per-token billing — see the syllabus and AI Policy for current pricing and the recommended starting tier. Budget for this the same way you’d budget for a textbook.</li>
+<li>Claude Code is <strong>not free</strong>, and the free Claude plan does not include it. It requires either a paid subscription or per-token billing. See the <a href="https://alexcardazzi.github.io/econ311/syllabus.html#artificial-intelligence">Artificial Intelligence</a> section of the syllabus for current pricing and the recommended starting tier. Budget for this the same way you’d budget for a textbook.</li>
 <li>Install it once, on your own machine. You’ll use the same install for the rest of the course.</li>
+<li>Create your course folder now, if you haven’t already (e.g., a folder called <code>econ311</code> inside your Documents folder). Everything for this course will live there.</li>
 </ul>
 </section>
-<section id="checking-it-worked" class="level2">
-<h2 class="anchored" data-anchor-id="checking-it-worked">Checking It Worked</h2>
-<p>If you’re using a terminal (RStudio’s or your native one), open it and type:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">claude</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>If it launches and asks you to log in (or greets you if you’re already logged in), you’re set up correctly. If you get a “command not found” error, the install didn’t complete. Go back to the official docs or bring the error to office hours. If you’re using the GUI version, just open the app directly and confirm you can log in.</p>
-<p>Note that Claude may also ask: “<em>Is this a project you created or one you trust? (Like your own code, a well-known open source project, or work from your team). If not, take a moment to review what’s in this folder first.</em>” Personally, I do not give Claude access to all of my files/folders. Instead, I first navigate to the folder I want it to work within (e.g., a folder where all of your ECON 311 material will live) before launching it. To do so, I type: <code>cd Documents/school/Spring 20XX/econ311</code> (or whatever your specific filepath is), and then type <code>claude</code>. In this case, Claude is only given access to files/folders in that folder, but not outside.</p>
+<section id="setting-up-claude-code" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="setting-up-claude-code">Setting Up Claude Code</h2>
+<section id="step-1-open-the-terminal-in-rstudio" class="level3 page-columns page-full">
+<h3 class="anchored" data-anchor-id="step-1-open-the-terminal-in-rstudio">Step 1: Open the Terminal in RStudio</h3>
+<p>Open RStudio and click the <strong>Terminal</strong> tab in the bottom-left panel. If you don’t see it, go to “Tools &gt; Terminal &gt; New Terminal”.</p>
+<p><strong>On Windows</strong>, RStudio can use a few different types of terminal, and we want PowerShell. Go to “Tools &gt; Global Options… &gt; Terminal”, change “New terminals open with” to PowerShell, and click OK. Then, open a new terminal with “Tools &gt; Terminal &gt; New Terminal”. You should see a line that starts with <code>PS</code>, like <code>PS C:\Users\yourname&gt;</code>.</p>
+<p><strong>On Mac</strong>, there is nothing to change.</p>
+
+<div class="no-row-height column-margin column-container"><div class="margin-aside">
+<p><strong>Having trouble installing R or RStudio?</strong> Claude can help with that, too. Open your computer’s own terminal instead (on Windows, search for PowerShell in the Start menu; on Mac, search for Terminal), and follow Step 2 there. When it finishes, close that window, open a new one, type <code>claude</code>, and log in. Then, tell Claude that you need help installing R and RStudio. Once RStudio is working, come back to Step 1. You will not need to install Claude Code again.</p>
+</div></div></section>
+<section id="step-2-install-claude-code" class="level3 page-columns page-full">
+<h3 class="anchored" data-anchor-id="step-2-install-claude-code">Step 2: Install Claude Code</h3>
+<p>Paste the command for your computer into the Terminal and press Enter. These commands come from the <a href="https://code.claude.com/docs/en/setup">official setup page</a>. If they ever stop working, check that page for the current version.</p>
+<p><strong>Windows</strong>:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">irm</span> https<span class="op">://</span>claude<span class="op">.</span><span class="fu">ai</span><span class="op">/</span>install<span class="op">.</span><span class="fu">ps1</span> <span class="op">|</span> <span class="fu">iex</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>Mac</strong>:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">curl</span> <span class="at">-fsSL</span> https://claude.ai/install.sh <span class="kw">|</span> <span class="fu">bash</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Wait for it to finish, and <strong>read the message at the end</strong>. If it says that the install location “is not in your PATH,” see <a href="#if-something-goes-wrong">If Something Goes Wrong</a> below. This is common, and it is fixable.</p>
+
+<div class="no-row-height column-margin column-container"><div class="margin-aside">
+<p>Both commands do the same thing: download Anthropic’s install script and run it. In general, be careful about pasting commands from the internet into a terminal. Only do so when you trust the source.</p>
+</div></div></section>
+<section id="step-3-check-that-it-installed" class="level3">
+<h3 class="anchored" data-anchor-id="step-3-check-that-it-installed">Step 3: Check That It Installed</h3>
+<p><strong>Close RStudio completely and reopen it</strong>, since it only notices newly installed programs when it starts. Then, go back to the Terminal tab and type:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">claude</span> <span class="at">--version</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>If you see a version number, the install worked.</p>
+</section>
+<section id="step-4-go-to-your-course-folder" class="level3">
+<h3 class="anchored" data-anchor-id="step-4-go-to-your-course-folder">Step 4: Go to Your Course Folder</h3>
+<p>Claude Code works inside whichever folder you launch it from. Personally, I do not give Claude access to all of my files/folders. Instead, I first navigate to the folder I want it to work within before launching it.</p>
+<p>A terminal is always “in” some folder, and you need three commands to get around. These work in both PowerShell and the Mac terminal:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Command</th>
+<th style="text-align: left;">What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><code>pwd</code></td>
+<td style="text-align: left;">Prints the folder you are currently in</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>ls</code></td>
+<td style="text-align: left;">Lists the files in that folder</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>cd &quot;folder/subfolder&quot;</code></td>
+<td style="text-align: left;">Moves you into a different folder</td>
+</tr>
+</tbody>
+</table>
+<p>For example (your specific filepath will be different):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> <span class="st">&quot;Documents/school/Spring 20XX/econ311&quot;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Keep the quotation marks. Without them, a space in a folder name (like the one in <code>Spring 20XX</code>) will cause an error. Then, type <code>pwd</code> to check that you ended up in the right place.</p>
+<p>If you can’t figure out your filepath, let your computer tell you:</p>
+<ul>
+<li><strong>Windows</strong>: find the folder in File Explorer, right-click it, and select “Copy as path”. Type <code>cd</code>, then a space, and then paste.</li>
+<li><strong>Mac</strong>: type <code>cd</code>, then a space, and then drag the folder from Finder into the terminal window.</li>
+</ul>
+<p>In Module 1.6, you will create an R Project in this folder. After that, this step gets easier: when you open your <code>.Rproj</code> file, RStudio’s Terminal should already start in your course folder. Type <code>pwd</code> to confirm.</p>
+</section>
+<section id="step-5-launch-claude-code" class="level3">
+<h3 class="anchored" data-anchor-id="step-5-launch-claude-code">Step 5: Launch Claude Code</h3>
+<p>Once you are in your course folder, type:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">claude</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The first time you do this, a few things will happen:</p>
+<ol type="1">
+<li><strong>You’ll be asked to log in.</strong> Your web browser will open. Sign in with your Anthropic account, and then return to the terminal.</li>
+<li><strong>You may be asked if you trust the folder.</strong> The message looks something like: “<em>Is this a project you created or one you trust? (Like your own code, a well-known open source project, or work from your team). If not, take a moment to review what’s in this folder first.</em>” Check that the folder listed is your course folder. If it is, say yes. If it isn’t, exit and go back to Step 4.</li>
+<li><strong>You’ll see a place to type.</strong> You are now talking to Claude instead of your terminal, so you can write in plain English.</li>
+</ol>
+<p>Try this as your first message:</p>
+<blockquote class="blockquote">
+<p>In one sentence: what folder are you working in, and what files do you see?</p>
+</blockquote>
+<p>If Claude names your course folder, everything is set up correctly.</p>
+</section>
+</section>
+<section id="working-with-claude-code" class="level2">
+<h2 class="anchored" data-anchor-id="working-with-claude-code">Working with Claude Code</h2>
+<p>Claude will ask for your permission before it does certain things, like editing a file or running a command. <strong>Read what it is asking before you say yes.</strong> This is one of the main ways you stay in charge of the work. If you don’t understand a request, say no and ask Claude to explain it.</p>
+<p>Here are the basics for everyday use:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">To do this…</th>
+<th style="text-align: left;">Do this…</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Stop Claude while it’s working</td>
+<td style="text-align: left;">Press <code>Esc</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Change how often Claude asks permission</td>
+<td style="text-align: left;">Press <code>Shift + Tab</code> to cycle through modes (the current mode is displayed on screen)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Leave Claude Code</td>
+<td style="text-align: left;">Type <code>/exit</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pick up your most recent conversation</td>
+<td style="text-align: left;">From your course folder, type <code>claude -c</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Choose from older conversations</td>
+<td style="text-align: left;">From your course folder, type <code>claude -r</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Log in again or switch accounts</td>
+<td style="text-align: left;">Type <code>/login</code> inside of Claude Code</td>
+</tr>
+</tbody>
+</table>
+<p>While you are learning, I recommend leaving the permission mode on manual, so that you see every change before it happens.</p>
+<section id="workflow" class="level3">
+<h3 class="anchored" data-anchor-id="workflow">Workflow</h3>
+<p>A typical work session looks like this:</p>
+<ol type="1">
+<li><strong>Open your <code>.Rproj</code> file</strong>, click the <strong>Terminal</strong> tab, and type <code>claude</code>.</li>
+<li><strong>Work one step at a time.</strong> Have Claude read the data and give you a summary. Then, <em>you</em> decide what to do next, and have Claude help you do it.</li>
+<li><strong>Watch and approve.</strong> You should be able to see Claude writing code in the Terminal. Once you approve it, that code will be saved in your file.</li>
+<li><strong>Read and run the code yourself.</strong> Open the file in RStudio (in the <strong>Source</strong> panel, right above the Terminal), read through the code, and run it line by line.</li>
+<li><strong>Ask questions.</strong> If something breaks, read the error message first. If it still doesn’t make sense, go back to the Terminal and ask Claude about it.</li>
+</ol>
+<p>Then, repeat steps 2 through 5 until you are finished.</p>
+</section>
+</section>
+<section id="if-something-goes-wrong" class="level2">
+<h2 class="anchored" data-anchor-id="if-something-goes-wrong">If Something Goes Wrong</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">What you see</th>
+<th style="text-align: left;">What it means</th>
+<th style="text-align: left;">What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><code>object &#39;claude&#39; not found</code></td>
+<td style="text-align: left;">You typed in the R Console</td>
+<td style="text-align: left;">Click the <strong>Terminal</strong> tab</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>&#39;irm&#39; is not recognized...</code> or <code>irm: command not found</code></td>
+<td style="text-align: left;">Your terminal is not PowerShell</td>
+<td style="text-align: left;">Go back to Step 1 and switch to PowerShell</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>A parameter cannot be found that matches parameter name &#39;fsSL&#39;</code></td>
+<td style="text-align: left;">You used the Mac command on Windows</td>
+<td style="text-align: left;">Use the Windows command</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>claude</code> is “not recognized” or “command not found”</td>
+<td style="text-align: left;">Your terminal can’t find Claude Code</td>
+<td style="text-align: left;">Close and reopen RStudio. If that doesn’t work, see below</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Claude can’t see your files</td>
+<td style="text-align: left;">You launched it from the wrong folder</td>
+<td style="text-align: left;">Type <code>/exit</code>, then go back to Step 4</td>
+</tr>
+</tbody>
+</table>
+<p>If reopening RStudio did not fix the “not recognized” or “command not found” error, then Claude Code is probably installed, but its folder is missing from your computer’s <strong>PATH</strong>. This is the list of places your computer looks for programs. To add it:</p>
+<p><strong>Windows</strong> (paste both lines into the Terminal):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode powershell code-with-copy"><code class="sourceCode powershell"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="va">$currentPath</span> <span class="op">=</span> <span class="op">[</span>Environment<span class="op">]::</span>GetEnvironmentVariable<span class="op">(</span><span class="st">&#39;PATH&#39;</span><span class="op">,</span> <span class="st">&#39;User&#39;</span><span class="op">)</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="op">[</span>Environment<span class="op">]::</span>SetEnvironmentVariable<span class="op">(</span><span class="st">&#39;PATH&#39;</span><span class="op">,</span> <span class="op">(</span><span class="st">&quot;</span><span class="va">$currentPath</span><span class="st">;</span><span class="va">$env</span><span class="op">:</span><span class="va">USERPROFILE</span><span class="st">\.local\bin&quot;</span> <span class="op">-replace</span> <span class="st">&#39;;+&#39;</span><span class="op">,</span> <span class="st">&#39;;&#39;</span><span class="op">).</span><span class="fu">TrimStart</span><span class="op">(</span><span class="st">&#39;;&#39;</span><span class="op">),</span> <span class="st">&#39;User&#39;</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>Mac</strong>:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="bu">echo</span> <span class="st">&#39;export PATH=&quot;$HOME/.local/bin:$PATH&quot;&#39;</span> <span class="op">&gt;&gt;</span> ~/.zshrc</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Then, close and reopen RStudio, and try <code>claude --version</code> again.</p>
+<p>If you are still stuck, check the <a href="https://code.claude.com/docs/en/troubleshoot-install">official troubleshooting page</a>, or bring a screenshot of the error to office hours. You can also paste the error into the regular Claude chat at <a href="https://claude.ai">claude.ai</a>.</p>
 </section>
 <section id="your-course-claude.md" class="level2">
 <h2 class="anchored" data-anchor-id="your-course-claude.md">Your Course CLAUDE.md</h2>
-<p>You’ll find the starter <code>CLAUDE.md</code> file on the course website at <a href="https://alexcardazzi.github.io/econ311/CLAUDE.md" class="uri">https://alexcardazzi.github.io/econ311/CLAUDE.md</a>. This is a plain-text file that tells Claude Code the ground rules for how it should help you in this specific class — think of it as instructions you give the tool, not instructions it gives you. You will need to download this file and place it in the folder you are starting Claude from (ideally your course folder located at something like: <code>Documents/school/Spring 20XX/econ311</code>). Alternatively, you can open your notepad app or program, paste the contents of the link into it, and save as “CLAUDE.md” (be sure to <em>not</em> have .txt as the file extension).</p>
+<p>You’ll find the starter <code>CLAUDE.md</code> file on the course website at <a href="https://alexcardazzi.github.io/econ311/CLAUDE.md" class="uri">https://alexcardazzi.github.io/econ311/CLAUDE.md</a>. This is a plain-text file that tells Claude Code the ground rules for how it should help you in this specific class — think of it as instructions you give the tool, not instructions it gives you. You will need to download this file and place it in the folder you are starting Claude from (ideally your course folder located at something like: <code>Documents/school/Spring 20XX/econ311</code>). Alternatively, you can open your notepad app or program, paste the contents of the link into it, and save as “CLAUDE.md” (be sure to <em>not</em> have .txt as the file extension). If Claude is already open, type <code>/exit</code> and launch it again so that it reads the file.</p>
 </section>
 <section id="saving-the-course-notes" class="level2">
 <h2 class="anchored" data-anchor-id="saving-the-course-notes">Saving the Course Notes</h2>
