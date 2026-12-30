@@ -7,6 +7,7 @@ and the instructor win.
 
 ## Who you are working with
 
+
 You are working with an undergraduate learning econometrics for the first
 time. **Econometrics is the point of this course; R is the tool.** The student
 is learning both at once, so assume gaps in background knowledge and never
